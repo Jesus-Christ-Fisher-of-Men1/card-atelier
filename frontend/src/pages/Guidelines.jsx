@@ -33,7 +33,7 @@ export default function Guidelines() {
       <div>
         <p className="caption mb-3">Our covenant with you</p>
         <h1 className="font-display text-4xl sm:text-5xl tracking-tight">Sending Covenant & Privacy</h1>
-        <p className="mt-4 text-lg text-stone-600 max-w-2xl">{BRAND} is a ministry for sharing the goodness of God: greetings, glad tidings, comfort for those in distress, encouragement, and loving words of warning.</p>
+        <p className="mt-4 text-lg text-stone-600 max-w-2xl">{BRAND} is a ministry for sharing the goodness of GOD: greetings, glad tidings, comfort for those in distress, encouragement, and loving words of warning.</p>
       </div>
 
       <div className="grid md:grid-cols-3 gap-4">
@@ -46,7 +46,7 @@ export default function Guidelines() {
       </div>
 
       <Section icon={HeartHandshake} title="The Sending Covenant" testId="covenant-section">
-        <p>Every message sent through this ministry should agree with God's plan: true, kind, and given in love. Before sending a card, every customer agrees that their words, music, voice and video are meant to build up the person receiving them, never to harm them.</p>
+        <p>Every message sent through this ministry should agree with GOD'S plan: true, kind, and given in love. Before sending a card, every customer agrees that their words, music, voice and video are meant to build up the person receiving them, never to harm them.</p>
         <p className="font-semibold text-stone-900">This ministry is not for:</p>
         <ul className="list-disc pl-6 space-y-1">{NOT_ALLOWED.map((x) => <li key={x}>{x}</li>)}</ul>
         <p>Cards that break this covenant may be disabled without a refund. Accounts used for misconduct may be closed.</p>

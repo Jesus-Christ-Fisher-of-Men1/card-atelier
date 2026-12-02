@@ -264,7 +264,7 @@ function Reports() {
           {r.card_status === "disabled" && <button onClick={() => moderate(r, false)} className="px-4 py-2 rounded-full border border-stone-900/15 text-sm" data-testid={`restore-card-${r.id}`}>Restore</button>}
         </div>
       ))}
-      {list.length === 0 && <p className="text-stone-500" data-testid="reports-empty">No reports. Praise God.</p>}
+      {list.length === 0 && <p className="text-stone-500" data-testid="reports-empty">No reports. Praise GOD.</p>}
     </div>
   );
 }

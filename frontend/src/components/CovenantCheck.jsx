@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { HeartHandshake } from "lucide-react";
 
 export const COVENANT_TEXT =
-  "I agree to the Sending Covenant: this card carries goodness, comfort, encouragement or loving truth, consistent with God's plan. It is not for harassment, stalking, threats, deception or anything unlawful.";
+  "I agree to the Sending Covenant: this card carries goodness, comfort, encouragement or loving truth, consistent with GOD'S plan. It is not for harassment, stalking, threats, deception or anything unlawful.";
 
 export function CovenantCheck({ checked, onChange }) {
   return (
